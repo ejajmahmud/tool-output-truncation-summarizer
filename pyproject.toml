@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-output-truncation-summarizer"
+version = "0.1.0"
+description = "Compresses noisy stack traces, compiler logs, and test outputs into high-signal error-span summaries preserving line numbers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+tool-output-truncation-summarizer = "tool_output_truncation_summarizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tool_output_truncation_summarizer*"]
